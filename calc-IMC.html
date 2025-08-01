@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="CalcStyle.css" />
+    <title>CALCULADORA IMC</title>
+  </head>
+  <body>
+    <main>
+      <div class="formR">
+        <h1>CALCULADORA IMC</h1>
+        <label for="labelR">Nome</label>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Digite seu nome:"
+        />
+        <label for="alturaR">Altura</label>
+        <input
+          type="number"
+          name="altura"
+          id="altura"
+          placeholder="Digite sua altura:"
+        />
+        <label for="pesoR">Peso</label>
+        <input
+          type="number"
+          name="peso"
+          id="peso"
+          placeholder="Digite seu peso:"
+        />
+        <button id="btn_calcular" class="btn">Calcular</button>
+        <label for="descricaoR" id="descricaoR">Descrição:</label>
+        <textarea id="resultado" class="resultado"></textarea>
+      </div>
+    </main>
+    <script src="imc.js"></script>
+  </body>
+</html>
